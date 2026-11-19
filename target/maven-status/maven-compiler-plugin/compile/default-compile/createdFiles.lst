@@ -1,0 +1,6 @@
+com\Data\personalDAO.class
+com\view\principal.class
+com\model\personal.class
+com\view\frmPersonal$1.class
+com\view\frmPersonal.class
+com\Data\conexion.class
