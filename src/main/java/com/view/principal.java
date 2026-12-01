@@ -19,7 +19,7 @@ public class principal {
        conexion miConexion = new conexion();
        
        miConexion.conectar();
-        
+       
         
     }
     

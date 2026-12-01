@@ -39,7 +39,7 @@ public class personalDAO {
                 
                 lista.add(p);                                                
             }
-                        
+            
         }catch(SQLException ex){
             System.out.println("Exception:" + ex.toString());            
         }        
